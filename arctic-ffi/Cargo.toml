@@ -1,0 +1,19 @@
+[package]
+name = "arctic-ffi"
+version = "0.1.0"
+edition = "2024"
+description = "C ABI bindings for a few concrete instantiations of arctic::ConcurrentMap"
+repository = "https://github.com/nwtnni/arctic"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+name = "arctic_ffi"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+arctic-map = { path = ".." }
+
+[dev-dependencies]
+cbindgen = { version = "0.29", default-features = false }
+serde_json = "1"
